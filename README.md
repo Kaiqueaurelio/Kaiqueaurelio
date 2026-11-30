@@ -59,7 +59,7 @@ Minha trajetória acadêmica e profissional une rigor técnico, pesquisa aplicad
 
 ---
 
-## 🚀 Projetos em Destaque
+## 🚀 Projetos em destaque
 
 | Projeto | Descrição & Arquitetura | Tecnologias |
 | :--- | :--- | :--- |
@@ -72,7 +72,7 @@ Minha trajetória acadêmica e profissional une rigor técnico, pesquisa aplicad
 
 ---
 
-## 🎓 Projetos Acadêmicos & Pesquisa Científica (UNIP)
+## 🎓 Projetos acadêmicos & Pesquisa Científica (UNIP)
 
 - 🔬 **Iniciação Científica — Realidade Aumentada para TDAH (Merge Cube):**
   - **Orientação:** Prof. Dr. Alexandre Bozolan dos Santos (UNIP Osasco).
