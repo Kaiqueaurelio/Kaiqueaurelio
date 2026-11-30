@@ -38,7 +38,7 @@ Linguagens com que trabalho ou que estudo:
 
 ## Projetos em destaque
 
-- **[DecodeCAD](https://github.com/Kaiqueaurelio/decodec ad)** — aplicativo de desenho assistido por computador, desenvolvido em Rust.
+- **[DecodeCAD](https://github.com/Kaiqueaurelio/decodecad)** — aplicativo de desenho assistido por computador, desenvolvido em Rust.
 - **[Catálogo Decode Open Source](https://github.com/Kaiqueaurelio/decode-open-source-hub)** — catálogo para descobrir e comparar softwares open source.
 - **[Decode Analytics](https://github.com/Kaiqueaurelio/decodeanalytics)** — projeto de analytics com [site publicado](https://decodeanalyticsdev.vercel.app).
 
