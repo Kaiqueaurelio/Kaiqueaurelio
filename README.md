@@ -24,7 +24,7 @@
 
 Sou graduando em **Ciência da Computação na Universidade Paulista (UNIP, campus Osasco)**, com formação prevista para **2028**. Aprendo construindo projetos: tenho interesse em desenvolvimento de software, ferramentas de sistema com **Rust**, automação e aplicações com **Python**, inteligência artificial e desenvolvimento web.
 
-Atualmente utilizo **Linux como meu sistema operacional principal diário de desenvolvimento** (após transição completa do Windows), aproveitando o ecossistema POSIX nativo para compilação em Rust, bash scripting, pipelines de CI/CD e ambientes de servidores.
+Atualmente uso **Linux como meu sistema operacional principal**, depois de migrar do Windows. Esse é o ambiente que utilizo no meu dia a dia de desenvolvimento.
 
 Sou fundador da **Decode Analytics**, onde desenvolvo projetos digitais e exploro a integração entre software, dados, design e comunicação. Também participo do **Podka Podcast**, com conversas sobre tecnologia, cultura digital e inovação.
 
