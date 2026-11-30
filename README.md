@@ -2,7 +2,7 @@
 
 # Olá, eu sou Kaique Aurélio 👋
 
-### Ciência da Computação · UNIP (Campus Osasco) · Carapicuíba, SP
+### Ciência da Computação · UNIP (Campus Alphaville) · Carapicuíba, SP
 **Desenvolvimento de software · Rust · Python · Inteligência Artificial**
 
 <img src="https://github.com/Kaiqueaurelio.png" width="130" alt="Foto de perfil de Kaique Aurélio" style="border-radius: 50%;" />
@@ -22,7 +22,7 @@
 
 ## 🎯 Sobre mim
 
-Sou de **Carapicuíba - SP** e graduando em **Ciência da Computação na Universidade Paulista (UNIP, campus Osasco)**, com formação prevista para **2028**. Aprendo construindo projetos: tenho interesse em desenvolvimento de software, ferramentas de sistema com **Rust**, automação e aplicações com **Python**, inteligência artificial e desenvolvimento web.
+Sou de **Carapicuíba - SP** e graduando em **Ciência da Computação na Universidade Paulista (UNIP, campus Alphaville)**, com formação prevista para **2028**. Aprendo construindo projetos: tenho interesse em desenvolvimento de software, ferramentas de sistema com **Rust**, automação e aplicações com **Python**, inteligência artificial e desenvolvimento web.
 
 Atualmente uso **Linux como meu sistema operacional principal**, depois de migrar do Windows. Esse é o ambiente que utilizo no meu dia a dia de desenvolvimento.
 
@@ -36,7 +36,7 @@ Sou fundador da **Decode Analytics**, onde desenvolvo projetos digitais e explor
 ## 🎓 Projetos acadêmicos e formação
 
 **Bacharelado em Ciência da Computação — Universidade Paulista (UNIP)**  
-2024–2028 · em andamento · Osasco, SP
+2024–2028 · em andamento · Alphaville (Santana de Parnaíba / Barueri), SP
 
 A graduação complementa meus estudos práticos de programação, engenharia de software, redes, bancos de dados e desenvolvimento de aplicações. Entre os projetos acadêmicos e de pesquisa que desenvolvi:
 
