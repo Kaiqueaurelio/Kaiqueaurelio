@@ -6,6 +6,8 @@
 
 <img src="https://github.com/Kaiqueaurelio.png" width="130" alt="Foto de perfil de Kaique Aurélio" />
 
+[![Validação do README](https://github.com/Kaiqueaurelio/Kaiqueaurelio/actions/workflows/profile-readme.yml/badge.svg)](https://github.com/Kaiqueaurelio/Kaiqueaurelio/actions/workflows/profile-readme.yml)
+
 **Desenvolvimento de software · Inteligência artificial · Games**
 
 [GitHub](https://github.com/Kaiqueaurelio) · [Podka Podcast](https://open.spotify.com/episode/1S56H1wm7c2llmQ6TTkaoS?si=wjv7sOqlSQW0Ah3maByLBg) · [E-mail](mailto:kcaiquee@hotmail.com)
