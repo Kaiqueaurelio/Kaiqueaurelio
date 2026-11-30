@@ -81,7 +81,7 @@ Também estudo APIs REST, bancos de dados, visualização de dados, automação,
 | **[Decode Disk Doctor](https://github.com/Kaiqueaurelio/decode-disk-doctor-)** | Ferramenta de diagnóstico e monitoramento de unidades de armazenamento. | Rust |
 | **[Decode Analytics](https://github.com/Kaiqueaurelio/decodeanalytics)** | Plataforma de inteligência de dados e soluções digitais. [Acessar o site](https://decodeanalyticsdev.vercel.app). | TypeScript · Next.js |
 | **[Decode Analytics Academy](https://github.com/Kaiqueaurelio/decodeanalyticsacademy)** | Plataforma educacional com cursos, trilhas e conteúdos de tecnologia e análise de dados. | React · TypeScript · Supabase · PostgreSQL |
-| **[Ella Assistant](https://kaiqueaureliodev.vercel.app)** | Experimentos com assistente conversacional, IA, processamento de linguagem e visão computacional. | Python · IA · TensorFlow |
+| **[Ella Ribeiro AI](https://github.com/Kaiqueaurelio/ella-ai-analytics)** | Arquitetura de IA multimodal integrando motor de PLN, visão computacional e inferência em Python com backend concorrente em Rust (Axum). | `Python` · `Rust` · `IA/NLP` · `FastAPI` |
 
 ## 💼 Experiência profissional
 
