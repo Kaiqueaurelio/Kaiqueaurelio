@@ -1,33 +1,52 @@
+<div align="center">
 
-Kaique Aurélio Salvador de Oliveira Alves
+# Olá, eu sou Kaique Aurélio 👋
 
-Sobre mim
+### Estudante de Ciência da Computação na UNIP
 
-Olá! Eu sou Kaique Aurélio, estudante de Ciência da Computação na UNIP, apaixonado por tecnologia e inovação. Estou constantemente buscando aprender e aplicar novos conhecimentos em programação e desenvolvimento de software.
+<p>
+  <img src="https://github.com/Kaiqueaurelio.png" width="130" alt="Foto do perfil de Kaique Aurélio" />
+</p>
 
-• 🌱 Atualmente, estou explorando áreas como desenvolvimento web, inteligência artificial e jogos, procurando integrar teoria e prática em meus projetos.
+<p>
+  Tecnologia, desenvolvimento de software, inteligência artificial e games.
+</p>
 
-Além disso, sou o criador da inteligência artificial Ella Ribeiro e apresento o podcast "Pod ka podcast", onde discuto temas como tecnologia da informação, mundo dos games, filmes e saúde mental.
+</div>
 
-🎙️ Podka podcast:
-https://open.spotify.com/episode/1S56H1wm7c2llmQ6TTkaoS?si=wjv7sOqlSQW0Ah3maByLBg
+---
 
-Projetos Destacados
+## Sobre mim
 
-Jogo no App Inventor (Primeiro Semestre) - Jogo do Labirinto Sustentável
+Sou estudante de Ciência da Computação na UNIP e gosto de transformar ideias em projetos. Estou explorando desenvolvimento web, inteligência artificial e jogos, sempre aprendendo e colocando novos conhecimentos em prática.
 
-O "Jogo do Labirinto Sustentável" foi um projeto desafiador e envolvente que desenvolvi no primeiro semestre utilizando o App Inventor. Neste jogo educativo, os jogadores foram convidados a explorar um labirinto interativo que abordava o tema da reciclagem de forma divertida e informativa.
+Também sou criador da inteligência artificial **Ella Ribeiro** e apresento o podcast **Podka Podcast**, sobre tecnologia, games, filmes e saúde mental.
 
-Carrinho Seguidor de Linha (Segundo Semestre)
+## Tecnologias e ferramentas
 
-No segundo semestre, embarquei no desafio de projetar e construir um Carrinho Seguidor de Linha autônomo. Este projeto demandou aprofundamento na linguagem de programação C para programar a Arduino. Aprender a soldar todos os componentes do carrinho - desde sensores de proximidade e infravermelho até rodas, motores e shields incorporados - foi uma parte crucial do projeto que me desafiou a expandir minhas habilidades em robótica e automação.
+As ferramentas que já explorei em projetos e estudos:
 
-Jogo no Unity sobre Fauna Brasileira em Extinção (Terceiro Semestre)
+![C](https://img.shields.io/badge/C-00599C?style=for-the-badge&logo=c&logoColor=white)
+![Arduino](https://img.shields.io/badge/Arduino-00979D?style=for-the-badge&logo=arduino&logoColor=white)
+![Unity](https://img.shields.io/badge/Unity-222222?style=for-the-badge&logo=unity&logoColor=white)
+![MIT App Inventor](https://img.shields.io/badge/MIT%20App%20Inventor-8A2BE2?style=for-the-badge)
 
-No terceiro semestre, dediquei meus esforços ao desenvolvimento de um jogo em Unity, em gráficos 2D, dedicado à preservação dos animais da fauna brasileira em risco de extinção. Este projeto envolveu a criação de uma experiência interativa imersiva, onde os jogadores se envolviam na proteção de espécies ameaçadas através de desafios e cenários envolventes. Com mecânicas de jogo inovadoras, o jogo não apenas entreteve, mas também educou os jogadores sobre a importância da conservação ambiental e incentivou a conscientização sobre as espécies em perigo.
+## Projetos
 
-Contato
+- **Jogo do Labirinto Sustentável** — jogo educativo sobre reciclagem, desenvolvido no MIT App Inventor.
+- **Carrinho seguidor de linha** — projeto com Arduino, sensores, motores e programação em C.
+- **Jogo sobre a fauna brasileira** — jogo 2D desenvolvido no Unity para conscientizar sobre espécies ameaçadas.
 
-• 📧 Email: kcaiquee@hotmail.com
+## Podcast
 
-Fique à vontade para entrar em contato comigo para discutir oportunidades de colaboração, projetos interessantes ou apenas para trocar ideias sobre tecnologia e programação!
+🎙️ [Ouça o Podka Podcast no Spotify](https://open.spotify.com/episode/1S56H1wm7c2llmQ6TTkaoS?si=wjv7sOqlSQW0Ah3maByLBg)
+
+## Contato
+
+📧 [kcaiquee@hotmail.com](mailto:kcaiquee@hotmail.com)
+
+---
+
+<div align="center">
+  Obrigado pela visita! Fique à vontade para explorar meus repositórios e conversar sobre tecnologia e projetos.
+</div>
