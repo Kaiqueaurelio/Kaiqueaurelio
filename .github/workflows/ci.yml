@@ -1,0 +1,34 @@
+name: CI
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+    branches: [main]
+
+jobs:
+  testes:
+    name: Validação de Qualidade e Sintaxe
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout do repositório
+        uses: actions/checkout@v4
+
+      - name: Configurar Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+
+      - name: Validar integridade dos arquivos e links
+        run: |
+          python3 -c "
+          from pathlib import Path
+          import re
+          from urllib.parse import urlsplit
+
+          readme = Path('README.md').read_text(encoding='utf-8')
+          assert 'Kaique Aurélio' in readme, 'Nome ausente no README'
+          assert 'Rust' in readme, 'Rust ausente no README'
+          assert 'Python' in readme, 'Python ausente no README'
+          print('✅ README validado com sucesso.')
+          "

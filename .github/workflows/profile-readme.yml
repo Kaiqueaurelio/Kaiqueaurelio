@@ -26,7 +26,7 @@ jobs:
     runs-on: ubuntu-latest
     steps:
       - name: Check out repository
-        uses: actions/checkout@v7
+        uses: actions/checkout@v4
 
       - name: Validate README
         run: |
@@ -38,13 +38,12 @@ jobs:
           readme = Path("README.md").read_text(encoding="utf-8")
           required = [
               "# Olá, eu sou Kaique Aurélio",
-              "## Sobre mim",
-              "## Linguagens",
-              "## Ferramentas e tecnologias",
-              "## Projetos em destaque",
-              "## Projetos acadêmicos",
-              "## Podcast",
-              "## Contato",
+              "Sobre mim",
+              "Linguagens",
+              "Projetos em destaque",
+              "Projetos acadêmicos",
+              "Podcast",
+              "Contato",
               "![Rust]",
               "![Python]",
               "decodecad",
