@@ -1,0 +1,69 @@
+name: Validate profile README
+
+on:
+  push:
+    branches: [main]
+    paths:
+      - README.md
+      - .github/workflows/profile-readme.yml
+  pull_request:
+    branches: [main]
+    paths:
+      - README.md
+      - .github/workflows/profile-readme.yml
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+concurrency:
+  group: profile-readme-${{ github.ref }}
+  cancel-in-progress: true
+
+jobs:
+  validate-readme:
+    name: Check profile content and links
+    runs-on: ubuntu-latest
+    steps:
+      - name: Check out repository
+        uses: actions/checkout@v7
+
+      - name: Validate README
+        run: |
+          python3 - <<'PY'
+          from pathlib import Path
+          import re
+          from urllib.parse import urlsplit
+
+          readme = Path("README.md").read_text(encoding="utf-8")
+          required = [
+              "# Olá, eu sou Kaique Aurélio",
+              "## Sobre mim",
+              "## Linguagens",
+              "## Ferramentas e tecnologias",
+              "## Projetos em destaque",
+              "## Projetos acadêmicos",
+              "## Podcast",
+              "## Contato",
+              "![Rust]",
+              "![Python]",
+              "decodecad",
+          ]
+          missing = [item for item in required if item not in readme]
+          if missing:
+              raise SystemExit("README is missing required content: " + ", ".join(missing))
+
+          links = re.findall(r"\]\(([^)]+)\)", readme)
+          invalid = [
+              link for link in links
+              if any(char.isspace() for char in link)
+              or urlsplit(link).scheme not in {"https", "mailto"}
+          ]
+          if invalid:
+              raise SystemExit("README contains malformed links: " + ", ".join(invalid))
+
+          if '<img src="https://github.com/Kaiqueaurelio.png"' not in readme:
+              raise SystemExit("Profile image is missing or has an unexpected source")
+
+          print(f"README validation passed ({len(links)} links checked).")
+          PY
