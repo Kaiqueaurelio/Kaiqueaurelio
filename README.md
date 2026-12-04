@@ -76,15 +76,15 @@ Também estudo APIs REST, bancos de dados, visualização de dados, automação,
 
 ## 🚀 Projetos em destaque
 
-| Projeto | Descrição | Tecnologias |
-| :--- | :--- | :--- |
-| **[DecodeCAD](https://github.com/Kaiqueaurelio/decodecad)** | Aplicação CAD de desenho vetorial, com foco em desempenho e ferramentas de engenharia. | Rust |
-| **[Decode Open Source Hub](https://github.com/Kaiqueaurelio/decode-open-source-hub)** | Hub para descobrir, organizar e comparar softwares de código aberto. | Rust · Web |
-| **[Decode Disk Doctor](https://github.com/Kaiqueaurelio/decode-disk-doctor-)** | Ferramenta Rust de diagnóstico e recuperação de discos, ainda em fase inicial de desenvolvimento. | Rust |
-| **[Decode Analytics](https://github.com/Kaiqueaurelio/decodeanalytics)** | Aplicação web para apresentar produtos e serviços e apoiar a operação da Decode Analytics. [Acessar o site](https://decodeanalyticsdev.vercel.app). | React · TypeScript · Supabase |
-| **[Decode Analytics Academy](https://github.com/Kaiqueaurelio/decodeanalyticsacademy)** | Plataforma acadêmica para áreas de computação, em desenvolvimento ativo. | React · TypeScript · Supabase |
-| **[Portfólio Acadêmico](https://github.com/Kaiqueaurelio/portifoliofaculdade)** | Coleção de exercícios de graduação em Java, interfaces Swing e SQL Server, com contexto no README. | Java · SQL Server |
-| **[Ella Ribeiro AI](https://github.com/Kaiqueaurelio/ella-ai-analytics)** | Protótipo com API Python/FastAPI demonstrativa, backend Rust e frontend TypeScript; o README detalha o que já funciona e as próximas integrações. | Python · Rust · TypeScript · FastAPI |
+| Projeto | Descrição | Tecnologias | Link |
+| :--- | :--- | :--- | :--- |
+| **DecodeCAD** | Aplicação CAD de desenho vetorial, com foco em desempenho e ferramentas de engenharia. | Rust | [Ver repositório](https://github.com/Kaiqueaurelio/decodecad) |
+| **Decode Open Source Hub** | Hub para descobrir, organizar e comparar softwares de código aberto. | Rust · Web | [Ver repositório](https://github.com/Kaiqueaurelio/decode-open-source-hub) |
+| **Decode Disk Doctor** | Ferramenta Rust de diagnóstico e recuperação de discos, ainda em fase inicial de desenvolvimento. | Rust | [Ver repositório](https://github.com/Kaiqueaurelio/decode-disk-doctor-) |
+| **Decode Analytics** | Aplicação web para apresentar produtos e serviços e apoiar a operação da Decode Analytics. [Acessar o site](https://decodeanalyticsdev.vercel.app). | React · TypeScript · Supabase | [Ver repositório](https://github.com/Kaiqueaurelio/decodeanalytics) |
+| **Decode Analytics Academy** | Plataforma acadêmica para áreas de computação, em desenvolvimento ativo. | React · TypeScript · Supabase | [Ver repositório](https://github.com/Kaiqueaurelio/decodeanalyticsacademy) |
+| **Portfólio Acadêmico** | Coleção de exercícios de graduação em Java, interfaces Swing e SQL Server, com contexto no README. | Java · SQL Server | [Ver repositório](https://github.com/Kaiqueaurelio/portifoliofaculdade) |
+| **Ella Ribeiro AI** | Protótipo com API Python/FastAPI demonstrativa, backend Rust e frontend TypeScript; o README detalha o que já funciona e as próximas integrações. | Python · Rust · TypeScript · FastAPI | [Ver repositório](https://github.com/Kaiqueaurelio/ella-ai-analytics) |
 
 ## 💼 Experiência profissional
 
