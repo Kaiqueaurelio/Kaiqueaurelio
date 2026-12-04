@@ -14,7 +14,7 @@
 
 <br/>
 
-[Currículo e portfólio](https://kaiqueaureliodev.vercel.app) · [LinkedIn](https://www.linkedin.com/in/kaique-aurelio/) · [Decode Analytics](https://decodeanalyticsdev.vercel.app) · [Podka Podcast](https://open.spotify.com/episode/1S56H1wm7c2llmQ6TTkaoS?si=wjv7sOqlSQW0Ah3maByLBg) · [E-mail](mailto:kcaiquee@hotmail.com)
+Currículo e portfólio · LinkedIn · Decode Analytics · Podka Podcast · E-mail
 
 </div>
 
@@ -31,7 +31,7 @@ Sou fundador da **Decode Analytics**, onde desenvolvo projetos digitais e explor
 - 🦀 **Desenvolvimento:** projetos de software em Rust, Python e tecnologias web.
 - 🔬 **Pesquisa e educação:** projeto com realidade aumentada e Merge Cube voltado a experiências de aprendizagem inclusivas.
 - 🤖 **Inteligência artificial:** desenvolvimento de experimentos com assistentes conversacionais, processamento de linguagem e visão computacional.
-- 🤝 **Colaboração:** experiência em projetos acadêmicos em equipe, suporte técnico e operações logísticas.
+- 🤝 **Colaboração:** experiência em projetos acadêmicos em equipe.
 
 ## 🎓 Projetos acadêmicos e formação
 
@@ -44,13 +44,13 @@ A graduação complementa meus estudos práticos de programação, engenharia de
 - 🎮 **Jogos educativos sobre sustentabilidade:** desenvolvimento em equipe de quatro jogos — *Labirinto Sustentável*, *Fauna Brasileira*, *A Cesta do Lixo* e *Limpeza do Rio Tietê* — com foco em educação ambiental e gamificação. O portfólio registra liderança de uma equipe de seis pessoas.
 - 🤖 **Robótica educacional:** protótipo de carrinho autônomo seguidor de linha com Arduino, C/C++, sensores e motores, aplicando lógica embarcada e controle PID.
 - 🌊 **Cleaner River:** projeto multiplayer de conscientização ambiental com Unity/C#, Firebase e persistência NoSQL, aplicando conceitos de redes, autenticação e desenvolvimento cliente-servidor.
-- 📊 **Brasília Segura:** dashboard para explorar dados públicos de segurança por região e período. [Ver repositório](https://github.com/Kaiqueaurelio/brasilia-segura).
+- 📊 **Brasília Segura:** dashboard para explorar dados públicos de segurança por região e período. Repositório: `github.com/Kaiqueaurelio/brasilia-segura`
 
 ## 🛠️ Tecnologias e competências
 
 ### Linguagens de programação
 
-![Rust](https://img.shields.io/badge/Rust-000000?style=for-the-badge&logo=rust&logoColor=white)
+![Rust](https://img.shields.io/badge/Rust-7A3B0A?style=for-the-badge&logo=rust&logoColor=white)
 ![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
 ![C++](https://img.shields.io/badge/C++-00599C?style=for-the-badge&logo=c%2B%2B&logoColor=white)
 ![C](https://img.shields.io/badge/C-A8B9CC?style=for-the-badge&logo=c&logoColor=black)
@@ -66,7 +66,7 @@ A graduação complementa meus estudos práticos de programação, engenharia de
 ![Supabase](https://img.shields.io/badge/Supabase-3ECF8E?style=for-the-badge&logo=supabase&logoColor=white)
 ![TensorFlow](https://img.shields.io/badge/TensorFlow-FF6F00?style=for-the-badge&logo=tensorflow&logoColor=white)
 ![Arduino](https://img.shields.io/badge/Arduino-00979D?style=for-the-badge&logo=arduino&logoColor=white)
-![Unity](https://img.shields.io/badge/Unity-101010?style=for-the-badge&logo=unity&logoColor=white)
+![Unity](https://img.shields.io/badge/Unity-555555?style=for-the-badge&logo=unity&logoColor=white)
 ![Linux](https://img.shields.io/badge/Linux-FCC624?style=for-the-badge&logo=linux&logoColor=black)
 ![GitHub Actions](https://img.shields.io/badge/GitHub_Actions-2088FF?style=for-the-badge&logo=github-actions&logoColor=white)
 
@@ -76,31 +76,19 @@ Também estudo APIs REST, bancos de dados, visualização de dados, automação,
 
 ## 🚀 Projetos em destaque
 
-| Projeto | Descrição | Tecnologias | Link |
+| Projeto | Descrição | Tecnologias | Repositório |
 | :--- | :--- | :--- | :--- |
-| **DecodeCAD** | Aplicação CAD de desenho vetorial, com foco em desempenho e ferramentas de engenharia. | Rust | [Ver repositório](https://github.com/Kaiqueaurelio/decodecad) |
-| **Decode Open Source Hub** | Hub para descobrir, organizar e comparar softwares de código aberto. | Rust · Web | [Ver repositório](https://github.com/Kaiqueaurelio/decode-open-source-hub) |
-| **Decode Disk Doctor** | Ferramenta Rust de diagnóstico e recuperação de discos, ainda em fase inicial de desenvolvimento. | Rust | [Ver repositório](https://github.com/Kaiqueaurelio/decode-disk-doctor-) |
-| **Decode Analytics** | Aplicação web para apresentar produtos e serviços e apoiar a operação da Decode Analytics. [Acessar o site](https://decodeanalyticsdev.vercel.app). | React · TypeScript · Supabase | [Ver repositório](https://github.com/Kaiqueaurelio/decodeanalytics) |
-| **Decode Analytics Academy** | Plataforma acadêmica para áreas de computação, em desenvolvimento ativo. | React · TypeScript · Supabase | [Ver repositório](https://github.com/Kaiqueaurelio/decodeanalyticsacademy) |
-| **Portfólio Acadêmico** | Coleção de exercícios de graduação em Java, interfaces Swing e SQL Server, com contexto no README. | Java · SQL Server | [Ver repositório](https://github.com/Kaiqueaurelio/portifoliofaculdade) |
-| **Ella Ribeiro AI** | Protótipo com API Python/FastAPI demonstrativa, backend Rust e frontend TypeScript; o README detalha o que já funciona e as próximas integrações. | Python · Rust · TypeScript · FastAPI | [Ver repositório](https://github.com/Kaiqueaurelio/ella-ai-analytics) |
-
-## 💼 Experiência profissional
-
-Minha trajetória inclui suporte técnico ao usuário, operações logísticas e de varejo e desenvolvimento de projetos digitais. Essas experiências fortaleceram competências que também aplico na programação: investigação de problemas, organização, atenção aos detalhes e colaboração.
-
-- **Fundador — Decode Analytics:** criação de sites e aplicações web, integrações com APIs e bancos de dados, dashboards e materiais de identidade digital.
-- **Auxiliar de loja — Approve Eldorado** · jan.–abr. 2026: atendimento, recebimento e conferência de mercadorias, estoque e organização da loja.
-- **Auxiliar de shipping — Mercado Livre** · jun.–nov. 2025: triagem, conferência, embalagem e expedição de pedidos.
-- **Ajudante geral — Lojas Belian Moda** · fev.–jun. 2024: organização de estoque, separação de pedidos e suporte operacional.
-- **Auxiliar de embarque — J&T Express** · jun.–ago. 2022: triagem e organização de cargas em operação logística.
-- **Auxiliar de embarque — Correios** · abr. 2021–jan. 2022: separação e encaminhamento de encomendas.
-- **Analista de suporte ao usuário (L1/L2) — Parla Contact Center** · abr.–jun. 2019: diagnóstico de conectividade, suporte técnico e gestão de chamados.
+| **DecodeCAD** | Aplicação CAD de desenho vetorial, com foco em desempenho e ferramentas de engenharia. | Rust | `github.com/Kaiqueaurelio/decodecad` |
+| **Decode Open Source Hub** | Hub para descobrir, organizar e comparar softwares de código aberto. | Rust · Web | `github.com/Kaiqueaurelio/decode-open-source-hub` |
+| **Decode Disk Doctor** | Ferramenta Rust de diagnóstico e recuperação de discos, ainda em fase inicial de desenvolvimento. | Rust | `github.com/Kaiqueaurelio/decode-disk-doctor-` |
+| **Decode Analytics** | Aplicação web para apresentar produtos e serviços e apoiar a operação da Decode Analytics. | React · TypeScript · Supabase | `github.com/Kaiqueaurelio/decodeanalytics` |
+| **Decode Analytics Academy** | Plataforma acadêmica para áreas de computação, em desenvolvimento ativo. | React · TypeScript · Supabase | `github.com/Kaiqueaurelio/decodeanalyticsacademy` |
+| **Portfólio Acadêmico** | Coleção de exercícios de graduação em Java, interfaces Swing e SQL Server, com contexto no README. | Java · SQL Server | `github.com/Kaiqueaurelio/portifoliofaculdade` |
+| **Ella Ribeiro AI** | Protótipo com API Python/FastAPI demonstrativa, backend Rust e frontend TypeScript; o README detalha o que já funciona e as próximas integrações. | Python · Rust · TypeScript · FastAPI | `github.com/Kaiqueaurelio/ella-ai-analytics` |
 
 ## 📜 Cursos
 
-- **Computação em Nuvem — Parte 1 e Parte 2**, DIO · 2024. [Parte 1](https://kaiqueaureliodev.vercel.app/certificates/dio-computacao-nuvem-1.pdf) · [Parte 2](https://kaiqueaureliodev.vercel.app/certificates/dio-computacao-nuvem-2.pdf)
+- **Computação em Nuvem — Parte 1 e Parte 2**, DIO · 2024.
 
 ## 📊 Estatísticas GitHub
 
@@ -113,19 +101,19 @@ Minha trajetória inclui suporte técnico ao usuário, operações logísticas e
 
 ## 🎙️ Podcast
 
-🎙️ [Ouça o Podka Podcast no Spotify](https://open.spotify.com/episode/1S56H1wm7c2llmQ6TTkaoS?si=wjv7sOqlSQW0Ah3maByLBg) — conversas sobre IA, segurança, cultura digital e saúde mental.
+🎙️ **Podka Podcast no Spotify** — conversas sobre IA, segurança, cultura digital e saúde mental.
 
 ---
 
 ## 📬 Contato
 
-- 🌐 **Portfólio e currículo:** [kaiqueaureliodev.vercel.app](https://kaiqueaureliodev.vercel.app)
-- 💼 **LinkedIn:** [kaique-aurelio](https://www.linkedin.com/in/kaique-aurelio/)
-- 🏢 **Decode Analytics:** [decodeanalyticsdev.vercel.app](https://decodeanalyticsdev.vercel.app)
-- 📧 **E-mail:** [kcaiquee@hotmail.com](mailto:kcaiquee@hotmail.com)
+- 🌐 **Portfólio e currículo:** `kaiqueaureliodev.vercel.app`
+- 💼 **LinkedIn:** `linkedin.com/in/kaique-aurelio`
+- 🏢 **Decode Analytics:** `decodeanalyticsdev.vercel.app`
+- 📧 **E-mail:** `kcaiquee@hotmail.com`
 
 ---
 
 <div align="center">
-  <sub>Aprendendo continuamente e construindo projetos com curiosidade, colaboração e atenção aos detalhes.</sub>
+  Aprendendo continuamente e construindo projetos com curiosidade, colaboração e atenção aos detalhes.
 </div>
