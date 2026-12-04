@@ -86,6 +86,10 @@ Também estudo APIs REST, bancos de dados, visualização de dados, automação,
 | **Portfólio Acadêmico** | Coleção de exercícios de graduação em Java, interfaces Swing e SQL Server, com contexto no README. | Java · SQL Server | `github.com/Kaiqueaurelio/portifoliofaculdade` |
 | **Ella Ribeiro AI** | Protótipo com API Python/FastAPI demonstrativa, backend Rust e frontend TypeScript; o README detalha o que já funciona e as próximas integrações. | Python · Rust · TypeScript · FastAPI | `github.com/Kaiqueaurelio/ella-ai-analytics` |
 
+## 💼 Experiência profissional
+
+- **Fundador — Decode Analytics:** criação de sites e aplicações web, integrações com APIs e bancos de dados, dashboards e materiais de identidade digital.
+
 ## 📜 Cursos
 
 - **Computação em Nuvem — Parte 1 e Parte 2**, DIO · 2024.
