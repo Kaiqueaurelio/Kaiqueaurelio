@@ -3,7 +3,7 @@
 # Olá, eu sou Kaique Aurélio 👋
 
 ### Ciência da Computação · UNIP (Campus Alphaville) · Carapicuíba, SP
-**Desenvolvimento de software · Rust · Python · Inteligência Artificial**
+**Desenvolvimento de software · JavaScript · TypeScript · React · Rust · Python · Inteligência Artificial — em busca de estágio em Desenvolvimento / Dados / IA**
 
 <img src="https://github.com/Kaiqueaurelio.png" width="130" alt="Foto de perfil de Kaique Aurélio" style="border-radius: 50%;" />
 
@@ -36,7 +36,7 @@ Sou fundador da **Decode Analytics**, onde desenvolvo projetos digitais e explor
 ## 🎓 Projetos acadêmicos e formação
 
 **Bacharelado em Ciência da Computação — Universidade Paulista (UNIP)**  
-2024–2028 · em andamento · Alphaville (Santana de Parnaíba / Barueri), SP
+fev/2023 – nov/2028 · em andamento · Alphaville (Santana de Parnaíba / Barueri), SP
 
 A graduação complementa meus estudos práticos de programação, engenharia de software, redes, bancos de dados e desenvolvimento de aplicações. Entre os projetos acadêmicos e de pesquisa que desenvolvi:
 
@@ -92,7 +92,7 @@ Minha trajetória inclui suporte técnico ao usuário, operações logísticas e
 
 - **Fundador — Decode Analytics:** criação de sites e aplicações web, integrações com APIs e bancos de dados, dashboards e materiais de identidade digital.
 - **Auxiliar de loja — Approve Eldorado** · jan.–abr. 2026: atendimento, recebimento e conferência de mercadorias, estoque e organização da loja.
-- **Auxiliar de shipping — Mercado Livre** · jul.–nov. 2025: triagem, conferência, embalagem e expedição de pedidos.
+- **Auxiliar de shipping — Mercado Livre** · jun.–nov. 2025: triagem, conferência, embalagem e expedição de pedidos.
 - **Ajudante geral — Lojas Belian Moda** · fev.–jun. 2024: organização de estoque, separação de pedidos e suporte operacional.
 - **Auxiliar de embarque — J&T Express** · jun.–ago. 2022: triagem e organização de cargas em operação logística.
 - **Auxiliar de embarque — Correios** · abr. 2021–jan. 2022: separação e encaminhamento de encomendas.
